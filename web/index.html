@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History Moments · 历史瞬间</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="mark">◈</div>
+    <div>
+      <h1>History Moments</h1>
+      <p>历史瞬间 · 照片、消息与出处</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <input id="q" type="search" placeholder="搜索人物、地点、年份、标签…" autocomplete="off">
+    <button id="randomBtn" class="btn">随机一张</button>
+    <button id="syncBtn" class="btn primary">同步</button>
+  </div>
+</header>
+
+<div class="stats" id="stats"></div>
+
+<main class="layout">
+  <aside class="sidebar">
+    <section class="panel">
+      <div class="panel-head"><h2>筛选</h2><button id="resetBtn" class="link">重置</button></div>
+      <label class="field"><span>起始年份</span><input id="yearFrom" type="number" min="1500" max="2030" placeholder="例如 1900"></label>
+      <label class="field"><span>结束年份</span><input id="yearTo" type="number" min="1500" max="2030" placeholder="例如 1999"></label>
+      <label class="field"><span>信源</span><select id="source"><option value="">全部信源</option></select></label>
+      <label class="field"><span>排序</span>
+        <select id="sort">
+          <option value="recent">最近收录</option>
+          <option value="year_desc">年代从新到旧</option>
+          <option value="year_asc">年代从旧到新</option>
+          <option value="oldest">最早收录</option>
+        </select>
+      </label>
+      <label class="check-line"><input id="hasImage" type="checkbox" checked> 只看有图的</label>
+      <p class="hint">图片优先缓存在本机 <code>data/media/</code>；社媒图片只作个人研究缓存，版权归原作者。</p>
+    </section>
+    <section class="panel note">
+      <p><strong>读法</strong>：档案/百科来源标为「档案」，社媒账号标为「社媒线索」。历史照片的标题、人物身份和日期经常被误传，详情页会给出核实提示。</p>
+    </section>
+  </aside>
+
+  <section class="content">
+    <div class="content-head">
+      <div>
+        <h2>历史瞬间</h2>
+        <p class="hint" id="metaLine">加载中…</p>
+      </div>
+      <div class="legend">
+        <span class="dot archive"></span>档案/百科
+        <span class="dot social"></span>社媒线索
+        <span class="dot disputed"></span>有争议
+      </div>
+    </div>
+    <div id="grid" class="grid"></div>
+    <div id="empty" class="empty hidden">
+      <h3>没有匹配的历史瞬间</h3>
+      <p>试试放宽年份、清空搜索，或点右上角「同步」抓取新内容。</p>
+      <button id="clearAll" class="btn">清空筛选</button>
+    </div>
+  </section>
+</main>
+
+<aside id="detail" class="detail">
+  <button id="closeDetail" class="close" aria-label="关闭">×</button>
+  <div id="detailBody"></div>
+</aside>
+
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>

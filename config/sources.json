@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "x-historyinmemes",
+      "name": "X · History in Memes",
+      "kind": "fxtwitter",
+      "url": "https://api.fxtwitter.com/2/profile/HistoryInMemes/statuses?count=25",
+      "homepage": "https://x.com/HistoryInMemes",
+      "license": "social-public",
+      "attribution": "@HistoryInMemes via FxTwitter",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 180,
+      "config": {
+        "handle": "HistoryInMemes",
+        "count": 25,
+        "include_replies": false,
+        "include_retweets": false
+      }
+    },
+    {
+      "id": "x-rarehistorical",
+      "name": "X · Rare Historical",
+      "kind": "fxtwitter",
+      "url": "https://api.fxtwitter.com/2/profile/RareHistorical/statuses?count=25",
+      "homepage": "https://x.com/RareHistorical",
+      "license": "social-public",
+      "attribution": "@RareHistorical via FxTwitter",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 180,
+      "config": {
+        "handle": "RareHistorical",
+        "count": 25,
+        "include_replies": false,
+        "include_retweets": true
+      }
+    },
+    {
+      "id": "x-historyvault",
+      "name": "X · History Vault",
+      "kind": "fxtwitter",
+      "url": "https://api.fxtwitter.com/2/profile/HistoryVault/statuses?count=25",
+      "homepage": "https://x.com/HistoryVault",
+      "license": "social-public",
+      "attribution": "@HistoryVault via FxTwitter",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 180,
+      "config": {
+        "handle": "HistoryVault",
+        "count": 25,
+        "include_replies": false,
+        "include_retweets": false
+      }
+    },
+    {
+      "id": "x-historydefined",
+      "name": "X · History Defined",
+      "kind": "fxtwitter",
+      "url": "https://api.fxtwitter.com/2/profile/historydefined/statuses?count=25",
+      "homepage": "https://x.com/historydefined",
+      "license": "social-public",
+      "attribution": "@historydefined via FxTwitter",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 180,
+      "config": {
+        "handle": "historydefined",
+        "count": 25,
+        "include_replies": false,
+        "include_retweets": false
+      }
+    },
+    {
+      "id": "wikipedia-otd",
+      "name": "Wikipedia · On This Day",
+      "kind": "wikipedia",
+      "url": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/selected",
+      "homepage": "https://en.wikipedia.org/wiki/Wikipedia:On_this_day/Today",
+      "license": "CC BY-SA / Wikimedia",
+      "attribution": "Wikipedia On This Day",
+      "tier": "archive",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 720,
+      "config": {
+        "max_items": 50,
+        "max_dates": 12,
+        "dates": [
+          "08/02",
+          "07/20",
+          "04/12",
+          "06/06",
+          "11/09",
+          "12/17",
+          "10/04",
+          "05/29",
+          "01/27",
+          "07/16"
+        ]
+      }
+    },
+    {
+      "id": "commons-history",
+      "name": "Wikimedia Commons · Historical",
+      "kind": "commons",
+      "url": "https://commons.wikimedia.org/w/api.php",
+      "homepage": "https://commons.wikimedia.org/",
+      "license": "Wikimedia Commons",
+      "attribution": "Wikimedia Commons contributors",
+      "tier": "archive",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 1440,
+      "config": {
+        "per_query": 8,
+        "max_items": 50,
+        "queries": [
+          "historical photograph",
+          "World War I photograph",
+          "Apollo 11",
+          "Berlin Wall 1989",
+          "1914 Munich",
+          "19th century portrait",
+          "history of aviation"
+        ]
+      }
+    }
+  ]
+}
